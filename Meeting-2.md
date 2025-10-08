@@ -1,4 +1,4 @@
-* Meeting 2: October 7 @ 8:45pm
+Meeting 2: October 7 @ 8:45pm
 
 * Wrapping up sprint 2:
 
