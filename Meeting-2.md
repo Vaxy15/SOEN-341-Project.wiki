@@ -10,4 +10,5 @@ Meeting 2: October 7 @ 8:45pm
 * Mountaga - still waiting for everything to be done in the backend for me test, decided to do unit tests to have more commits
 * Souméya - will start working on it tomorrow, doing the csv files
 * Anthony V. - waiting for my unit tests, but is finished with his part
+* Abderrahmane - wasn't present and didn't start
 
